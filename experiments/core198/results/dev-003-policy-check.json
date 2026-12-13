@@ -1,0 +1,8 @@
+{
+  "run_id": "live-policy-core198-dev-003",
+  "peak_lr": 0.0014621786400652434,
+  "warmup": 0.08,
+  "schedule": "cosine",
+  "weight_decay": 0.1,
+  "seed": 1450235051
+}
