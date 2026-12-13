@@ -1,8 +1,14 @@
 {
-  "run_id": "live-policy-core198-dev-003",
-  "peak_lr": 0.0014621786400652434,
-  "warmup": 0.08,
-  "schedule": "cosine",
-  "weight_decay": 0.1,
-  "seed": 1450235051
+  "source_recipe": "core198-dev-003",
+  "decision_step": 256,
+  "anchor_id": "core198-dev-anchor",
+  "anchor_loss": 2.181085968390107,
+  "forecast": 2.1856439502534384,
+  "lower_bound": 2.1528411949135022,
+  "threshold": 2.2028968280740084,
+  "expected_decision": "KEEP",
+  "decision": "KEEP",
+  "first_session_wall_seconds": 79.83574036499999,
+  "resume_wall_seconds": 80.48862605899996,
+  "last_step": 512
 }
